@@ -1,0 +1,7 @@
+{
+  "name": "learn-claude-js-examples",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.34.0"
+  }
+}
